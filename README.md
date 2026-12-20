@@ -14,6 +14,39 @@ Originally developed to manage my 700-hour study goal for the U.S. Bar Examinati
 
 https://lee-jooyun.github.io/study-countdown/
 
+## App Preview
+
+<p align="center">
+  <img src="./mobile.png" width="300" alt="Study Countdown mobile app screenshot">
+</p>
+
+<p align="center">
+  <em>Actual application running on a smartphone</em>
+</p>
+
+## Feature Highlights
+
+The following illustrations introduce the four main sections of the application.
+
+<table>
+  <tr>
+    <td width="50%">
+      <img src="./home.png" width="100%" alt="Home">
+    </td>
+    <td width="50%">
+      <img src="./record.png" width="100%" alt="Record">
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="./stats.png" width="100%" alt="Stats">
+    </td>
+    <td>
+      <img src="./settings.png" width="100%" alt="Settings">
+    </td>
+  </tr>
+</table>
+
 ## Key Features
 
 - Customizable study hour goals
